@@ -1,9 +1,14 @@
-# 每日安全资讯（2026-12-01）
+# 每日安全资讯（2026-12-02）
 
-- 字节跳动安全中心
-  - [ByteSRC发布《安全报告处置规则及奖励计划 V7.0》](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496445&idx=1&sn=e8aab235f4dd1921b4023b9b4b99e24f)
-- 奇安信威胁情报中心
-  - [11分钟到root：Cairn智能体自主挖出MONAI Label零日](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521589&idx=1&sn=512955a83ded1e0e58cce7f07cbdd9bc)
+- Paper - 知道创宇404实验室
+  - [通过沉浸式训练构建不成熟组织抵御网络危机的韧性](https://paper.seebug.org/3539)
 - 安全客-有思想的安全新媒体
-  - [Nature一篇报道RSA已被攻破  ，让全球密码圈一夜没睡](https://www.anquanke.com/post/id/316589)
-  - [AI智能体打进电网水厂，欧洲两国同时拉响警报](https://www.anquanke.com/post/id/316586)
+  - [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
+  - [科技云报到：AI竞争的最大误区：高估了模型，低估了数据](https://www.anquanke.com/post/id/316563)
+  - [号称100防渗透的美军云平台破了](https://www.anquanke.com/post/id/316597)
+- 奇安信威胁情报中心
+  - [AI 攻击进入“机器节奏”：从 BabidiGhost、Rhysida 到 ARTEX 的真实证据](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521601&idx=1&sn=6d60fbaac991a7ac08c28e1d6213af46)
+- 奇安信 CERT
+  - [【已复现】RabbitMQ OAuth2 令牌端点代理认证绕过漏洞(QVD-2026-118175)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508308&idx=1&sn=1143bcd0b53a44a992a566ddb1ca2297)
+- 绿盟科技CERT
+  - [【漏洞通告】RabbitMQ OAuth2未授权令牌获取漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494352&idx=1&sn=760c1c2bed33f1be2db37643c46bf7c1)
