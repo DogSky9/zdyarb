@@ -1,14 +1,15 @@
-# 每日安全资讯（2026-12-02）
+# 每日安全资讯（2026-12-04）
 
-- Paper - 知道创宇404实验室
-  - [通过沉浸式训练构建不成熟组织抵御网络危机的韧性](https://paper.seebug.org/3539)
-- 安全客-有思想的安全新媒体
-  - [Agent安全危机，瑞数信息击破“致命三要素”](https://www.anquanke.com/post/id/316601)
-  - [科技云报到：AI竞争的最大误区：高估了模型，低估了数据](https://www.anquanke.com/post/id/316563)
-  - [号称100防渗透的美军云平台破了](https://www.anquanke.com/post/id/316597)
-- 奇安信威胁情报中心
-  - [AI 攻击进入“机器节奏”：从 BabidiGhost、Rhysida 到 ARTEX 的真实证据](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521601&idx=1&sn=6d60fbaac991a7ac08c28e1d6213af46)
-- 奇安信 CERT
-  - [【已复现】RabbitMQ OAuth2 令牌端点代理认证绕过漏洞(QVD-2026-118175)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508308&idx=1&sn=1143bcd0b53a44a992a566ddb1ca2297)
 - 绿盟科技CERT
-  - [【漏洞通告】RabbitMQ OAuth2未授权令牌获取漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494352&idx=1&sn=760c1c2bed33f1be2db37643c46bf7c1)
+  - [【漏洞通告】Django任意文件写入漏洞（CVE-2026-124827）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494361&idx=1&sn=f7d8df242b64375db12f7fa74fd4259b)
+- Paper - 知道创宇404实验室
+  - [监控激活值以实现网络滥用的实时检测](https://paper.seebug.org/3541)
+- 字节跳动安全中心
+  - [火山引擎智能体攻防挑战赛收官！赛事结果公布](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496453&idx=1&sn=3a1d861e02af685d40eafffed956428f)
+- 奇安信威胁情报中心
+  - [Perplexity披露自主AI攻击：13分钟约4.8万次请求，目标是云端模型凭据](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521619&idx=1&sn=be057fb895c9ae269cfa811d689020bf)
+- CNVD漏洞平台
+  - [上周关注度较高的产品安全漏洞(20261123-20261129)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497561&idx=2&sn=3993afbee4386f0105ae2f21867e3b65)
+  - [CNVD漏洞周报2026年第47期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497561&idx=1&sn=7551f872a874b6cace9fe09941a01d62)
+- 奇安信 CERT
+  - [【已复现、特定条件可RCE】Django4Shell Django 任意文件写入漏洞(CVE-2026-124827)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508324&idx=1&sn=aaef14c6feb651f9a7e6281d2e4b4861)
