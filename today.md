@@ -1,15 +1,16 @@
-# 每日安全资讯（2026-12-04）
+# 每日安全资讯（2026-12-05）
 
-- 绿盟科技CERT
-  - [【漏洞通告】Django任意文件写入漏洞（CVE-2026-124827）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494361&idx=1&sn=f7d8df242b64375db12f7fa74fd4259b)
-- Paper - 知道创宇404实验室
-  - [监控激活值以实现网络滥用的实时检测](https://paper.seebug.org/3541)
 - 字节跳动安全中心
-  - [火山引擎智能体攻防挑战赛收官！赛事结果公布](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496453&idx=1&sn=3a1d861e02af685d40eafffed956428f)
+  - [抖音生活服务反爬专测上线！漏洞奖金1000元起步！](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496464&idx=1&sn=fcbd4f0aae94fc3f8bb12d214da3c5e4)
+- Paper - 知道创宇404实验室
+  - [行动中的“史密斯探员”：面向互联网规模的 MCP 工具自动化安全分析](https://paper.seebug.org/3542)
+- 绿盟科技CERT
+  - [【漏洞通告】vBulletin远程代码执行漏洞（CVE-2026-137330）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494426&idx=1&sn=3b5a4296f809cf26073096851afdc415)
 - 奇安信威胁情报中心
-  - [Perplexity披露自主AI攻击：13分钟约4.8万次请求，目标是云端模型凭据](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521619&idx=1&sn=be057fb895c9ae269cfa811d689020bf)
-- CNVD漏洞平台
-  - [上周关注度较高的产品安全漏洞(20261123-20261129)](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497561&idx=2&sn=3993afbee4386f0105ae2f21867e3b65)
-  - [CNVD漏洞周报2026年第47期](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497561&idx=1&sn=7551f872a874b6cace9fe09941a01d62)
+  - [供应链安全威胁档案周报——W49](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=2&sn=a293b42513a6ab1702135549cf9261df)
+  - [每周高级威胁情报解读(2026.11.27~12.03)](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521671&idx=1&sn=0d8072e147e7105e7db1d821d8744156)
 - 奇安信 CERT
-  - [【已复现、特定条件可RCE】Django4Shell Django 任意文件写入漏洞(CVE-2026-124827)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508324&idx=1&sn=aaef14c6feb651f9a7e6281d2e4b4861)
+  - [安全热点周报：黑客利用 WP Rocket 严重漏洞入侵 WordPress 网站，无需认证即可远程执行代码](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508332&idx=1&sn=0163a13978b70f2397243b1211aff961)
+- 360 Netlab Blog - Network Security Research Lab at 360
+  - [金融行业网络安全监测月报(202611)](https://blog.netlab.360.com/jin-rong-xing-ye-wang-luo-an-quan-jian-ce-yue-bao-202611/)
+  - [AI安全专题周报（20261204）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261204/)
