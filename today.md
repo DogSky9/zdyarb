@@ -1,15 +1,15 @@
-# 每日安全资讯（2026-12-11）
+# 每日安全资讯（2026-12-12）
 
 - Paper - 知道创宇404实验室
-  - [超越签名速度：面向大规模 PLC 部署的后量子远程证明](https://paper.seebug.org/3546)
+  - [一种模型无法适配所有攻击：面向 IEEE 802.11 入侵检测的稀疏专家专业化](https://paper.seebug.org/3547)
 - 微步在线研究响应中心
-  - [已复现！Apache httpd mod_http2 反向 DNS 查询条件竞争致远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509139&idx=2&sn=6fa94bf374623502a92bb09c44860f2a)
-  - [多个应用场景复现！.NET Framework 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509139&idx=1&sn=fb1e288872a844ed5fe0cc8757146607)
+  - [微软再发紧急补丁！IIS 远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509146&idx=1&sn=79a5dc1c57ad41ea70829d9d20fa06d6)
 - 绿盟科技CERT
-  - [【漏洞通告】Windows HTTP.sys信息泄露漏洞（CVE-2026-145705）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494502&idx=1&sn=012c223b6cbf800e836fb942cb3a2862)
+  - [【漏洞通告】Apache HTTP Server远程代码执行漏洞（CVE-2026-137827）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=2&sn=dc7492960f50556b0a01ae778be53080)
+  - [【已复现】Microsoft IIS远程代码执行漏洞（CVE-2026-105519）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494512&idx=1&sn=ce92155acdf1ed2882300c582270e288)
 - 奇安信威胁情报中心
-  - [NemesIIS：补丁刚落地，攻击者已经开始搜 machineKey](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521716&idx=1&sn=0e8b7a3c05db9a856e7cefebb991c8cb)
-- CNVD漏洞平台
-  - [关于Microsoft .NET Framework存在远程代码执行漏洞的安全公告](https://mp.weixin.qq.com/s?__biz=MzU3ODM2NTg2Mg==&mid=2247497581&idx=1&sn=1024d3e2d2b0869ecd9fc2a0303dbe33)
+  - [血雨腥风：NemesIIS（CVE-2026-142748）漏洞实际在野攻击活动手法揭密与 IOC](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521762&idx=1&sn=35e71a71f48eca4a343a298e3237771e)
+- 360 Netlab Blog - Network Security Research Lab at 360
+  - [AI安全专题周报（20261211）](https://blog.netlab.360.com/aian-quan-zhuan-ti-zhou-bao-20261211/)
 - 奇安信 CERT
-  - [【已复现、特定条件可RCE】Windows HTTP.sys 越界读取漏洞(CVE-2026-145705)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508392&idx=1&sn=df40a11083e1e49bfa432fbc8529bf72)
+  - [【在野利用，已复现】Microsoft IIS 远程代码执行漏洞(CVE-2026-105519)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508405&idx=1&sn=9252ff51b9efc0e7e0f46b599958cea3)
