@@ -1,13 +1,11 @@
-# 每日安全资讯（2026-12-23）
+# 每日安全资讯（2026-12-24）
 
-- 微步在线研究响应中心
-  - [已复现！Samba svcctl RPC 服务未授权堆内存信息泄露漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509193&idx=1&sn=4a7fcff96c86a129fe0452a5d7434041)
 - Paper - 知道创宇404实验室
-  - [只揭示所需信息：面向开放金融中与 AI 智能体共享财务数据的同意网关](https://paper.seebug.org/3552)
-  - [NebulaGuard：面向移动 GUI 智能体的内容安全与动作风险统一护栏](https://paper.seebug.org/3551)
+  - [当标志发号施令：智能体式自动驾驶中由间接提示注入引发的工具劫持安全分析](https://paper.seebug.org/3553)
 - 绿盟科技CERT
-  - [【漏洞通告】Samba svcctl RPC信息泄露漏洞（CVE-2026-125632）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494561&idx=1&sn=4a216375a8a0dd49bf54c547b058e1ea)
+  - [【漏洞通告】Webmin身份验证绕过漏洞（CVE-2026-156569）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=2&sn=7a1f690d7216552158bae55916361d1e)
+  - [【漏洞通告】OpenWrt uhttpd远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=1&sn=eff2750355f3e7a2e0e9cc792481e51c)
 - 奇安信威胁情报中心
-  - [从 IIS 异常到批量 .sorry：复盘一次“无明文勒索文件”入侵](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521857&idx=1&sn=ada9b06f5d6bab486d5ac173a4a0b35f)
+  - [一个AI小子把「作业机」挂上了公网，还没设密码](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521869&idx=1&sn=d4581ef226dd64e768b9ec8bef088d8c)
 - 奇安信 CERT
-  - [【已复现RCE、在野利用】Cisco Secure Firewall ASA/FTD VPN 堆缓冲区溢出漏洞(CVE-2026-131524)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508482&idx=1&sn=194f53f3d47e0304bc39121bff779c29)
+  - [【已复现】Webmin 未授权认证绕过漏洞(CVE-2026-156569)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508506&idx=1&sn=29788290767bf95a13154c7f10b61d05)
