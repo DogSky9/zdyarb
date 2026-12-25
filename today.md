@@ -1,11 +1,14 @@
-# 每日安全资讯（2026-12-24）
+# 每日安全资讯（2026-12-25）
 
-- Paper - 知道创宇404实验室
-  - [当标志发号施令：智能体式自动驾驶中由间接提示注入引发的工具劫持安全分析](https://paper.seebug.org/3553)
-- 绿盟科技CERT
-  - [【漏洞通告】Webmin身份验证绕过漏洞（CVE-2026-156569）](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=2&sn=7a1f690d7216552158bae55916361d1e)
-  - [【漏洞通告】OpenWrt uhttpd远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494570&idx=1&sn=eff2750355f3e7a2e0e9cc792481e51c)
+- 微步在线研究响应中心
+  - [已复现！OpenWrt uhttpd 内存破坏导致远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509198&idx=1&sn=f1b0baef06bf8fcabd86172866bd71d6)
+- 安全客-有思想的安全新媒体
+  - [两小时迭代7个版本，AI把供应链攻击做成流水线](https://www.anquanke.com/post/id/316704)
+  - [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年](https://www.anquanke.com/post/id/316701)
+  - [AI智能体技能投毒：财富500强员工让AI自己下载了攻击者的包](https://www.anquanke.com/post/id/316698)
+  - [13家券商被黑，香港证监会点名微软IIS](https://www.anquanke.com/post/id/316695)
+  - [装个AI技能，浏览器密码和钱包全被偷](https://www.anquanke.com/post/id/316692)
 - 奇安信威胁情报中心
-  - [一个AI小子把「作业机」挂上了公网，还没设密码](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521869&idx=1&sn=d4581ef226dd64e768b9ec8bef088d8c)
+  - [首轮861次模拟攻击注入，0次被人工标记：METR复盘Anthropic内部智能体控制缺口](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521889&idx=1&sn=1b1cae3f1922650cb61b5b5b32e8a09e)
 - 奇安信 CERT
-  - [【已复现】Webmin 未授权认证绕过漏洞(CVE-2026-156569)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508506&idx=1&sn=29788290767bf95a13154c7f10b61d05)
+  - [【已复现】OpenWrt uhttpd 未认证堆损坏远程代码执行漏洞(QVD-2026-137610)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508521&idx=1&sn=9e3cc30f32b66c2e23e3dc90c67e2bb6)
