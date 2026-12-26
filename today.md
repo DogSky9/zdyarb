@@ -1,14 +1,9 @@
-# 每日安全资讯（2026-12-25）
+# 每日安全资讯（2026-12-26）
 
 - 微步在线研究响应中心
-  - [已复现！OpenWrt uhttpd 内存破坏导致远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509198&idx=1&sn=f1b0baef06bf8fcabd86172866bd71d6)
-- 安全客-有思想的安全新媒体
-  - [两小时迭代7个版本，AI把供应链攻击做成流水线](https://www.anquanke.com/post/id/316704)
-  - [1400万客户信息泄露后，澳洲最大超市线上业务停摆到2027年](https://www.anquanke.com/post/id/316701)
-  - [AI智能体技能投毒：财富500强员工让AI自己下载了攻击者的包](https://www.anquanke.com/post/id/316698)
-  - [13家券商被黑，香港证监会点名微软IIS](https://www.anquanke.com/post/id/316695)
-  - [装个AI技能，浏览器密码和钱包全被偷](https://www.anquanke.com/post/id/316692)
-- 奇安信威胁情报中心
-  - [首轮861次模拟攻击注入，0次被人工标记：METR复盘Anthropic内部智能体控制缺口](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521889&idx=1&sn=1b1cae3f1922650cb61b5b5b32e8a09e)
+  - [已复现！金蝶云苍穹未授权远程命令执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=2&sn=31ea55853d8e5f9d71eda2be838b3a59)
+  - [原创漏洞 | 金蝶EAS Cloud 文件上传远程代码执行漏洞](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509209&idx=1&sn=12c4b96d787819ea7d947db456a8507f)
 - 奇安信 CERT
-  - [【已复现】OpenWrt uhttpd 未认证堆损坏远程代码执行漏洞(QVD-2026-137610)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508521&idx=1&sn=9e3cc30f32b66c2e23e3dc90c67e2bb6)
+  - [安全热点周报：苹果修复 iPhone 零日漏洞，该漏洞疑似被用于定向攻击](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508675&idx=1&sn=24aa6262bb655b21fa4b5af8819c3025)
+- 奇安信威胁情报中心
+  - [TTP 已死？AI 黑客的脑洞让每单都重新投胎](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521928&idx=1&sn=b5dba12355eef5605654e34bbf922829)
