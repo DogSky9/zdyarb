@@ -1,13 +1,16 @@
-# 每日安全资讯（2026-12-31）
+# 每日安全资讯（2027-01-01）
 
-- 字节跳动安全中心
-  - [面对AI攻击如何排查与止损？火山引擎三项AI安全服务免费体验！](https://mp.weixin.qq.com/s?__biz=MzUzMzcyMDYzMw==&mid=2247496487&idx=1&sn=41a025f14811c1c9b666ee98f69cbf43)
-- 微步在线研究响应中心
-  - [已复现！Linux Kernel IPv6 防火墙绕过漏洞（CVE-2026-157642）](https://mp.weixin.qq.com/s?__biz=Mzg5MTc3ODY4Mw==&mid=2247509243&idx=1&sn=78c982eb6e12aa9ff4c644d2b73098f5)
-- 绿盟科技CERT
-  - [【漏洞通告】金蝶EAS银企平台身份验证绕过漏洞](https://mp.weixin.qq.com/s?__biz=Mzk0MjE3ODkxNg==&mid=2247494593&idx=1&sn=19155be730edce16d3a064904de265b7)
+- 安全客-有思想的安全新媒体
+  - [AI黑客横扫新加坡：机场、医院、银行、博彩连环失守](https://www.anquanke.com/post/id/316768)
+  - [谷歌Gemini 4测试环境被入侵：员工凭证失守，部分模型代码被窃](https://www.anquanke.com/post/id/316766)
+  - [Claude桌面端被拆穿：153项查询，偷偷扫你电脑](https://www.anquanke.com/post/id/316763)
+  - [多所高校紧急通知：勒索病毒叠加AI，正在加密论文和实验数据](https://www.anquanke.com/post/id/316759)
+  - [5天攻击25家金融机构，AI只花了30美元](https://www.anquanke.com/post/id/316754)
+  - [数百万元被盗划敲响警钟：艺赛旗网银机器人如何让财务自动化“减负不增险”](https://www.anquanke.com/post/id/316748)
+- 360 Netlab Blog - Network Security Research Lab at 360
+  - [金融行业网络安全监测月报(202612)](https://blog.netlab.360.com/jin-rong-xing-ye-wang-luo-an-quan-jian-ce-yue-bao-202612/)
 - 奇安信 CERT
-  - [【已复现】Linux Kernel IPv6 防火墙绕过漏洞(CVE-2026-157642)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508841&idx=2&sn=ddf2ac8bff0b7f30ee777cbe56b61909)
-  - [【已复现】GNU C Library（glibc）本地权限提升漏洞(CVE-2026-136270)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508841&idx=1&sn=737207d559a39bba05711ba2ca518e1d)
+  - [安全热点周报：黑客利用 Halo2Shell 漏洞攻击未打补丁的自托管 HaloPSA 服务器](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=2&sn=ca27ae654806077ed71cf4b981ffa869)
+  - [【已复现】Linux Kernel TCP/IP ConfusedTCP 内存破坏漏洞(CVE-2026-157840)安全风险通告](https://mp.weixin.qq.com/s?__biz=MzU5NDgxODU1MQ==&mid=2247508854&idx=1&sn=8fb212544286fd72806de06131f67458)
 - 奇安信威胁情报中心
-  - [冷酷地深度解剖一个现实AI黑客：架构、资源、成本及战果大揭密](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247521993&idx=1&sn=c9bf817302d95b017f751397123a9466)
+  - [AI 拒绝了窃得凭据验证，却继续攻击 Exchange： CaravanCrawler 的16 小时入侵实录](https://mp.weixin.qq.com/s?__biz=MzI2MDc2MDA4OA==&mid=2247522007&idx=1&sn=4d1afa785bf9f8a2090073c0e074eceb)
